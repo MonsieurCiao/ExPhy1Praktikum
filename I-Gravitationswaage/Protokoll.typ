@@ -1,15 +1,50 @@
 #import "@preview/diverential:0.3.0": *
+
+#set heading(numbering: "1.")
+#set text(font: "New Computer Modern", size: 12pt, lang: "de")
+#show title: set align(center)
+#set outline.entry(fill: none)
+
+#align(center + horizon)[
+  #title[
+    I - Die Gravitationswaage
+  ]
+
+  #grid(
+    columns: (1fr, 1fr),
+    align(center)[
+      Lukas Chao, Lorenz Göpfert\
+      Tutor: Christoph Ellrott
+    ],
+    align(center)[
+      Durchführung: 07.12.2026\
+      Gruppe 05
+    ],
+  )
+]
+#pagebreak()
+#outline()
+
 #set page(
-  header: context [ Lukas Chao #h(1fr)
-    #datetime.today().display("[year]-[month]-[day]")
+  header: context [ Lukas Chao, Lorenz Göpfert #h(1fr)
+    #datetime.today().display("[month]-[year]")
   ],
   numbering: "1",
 )
-#set heading(numbering: "1.")
-#set text(font: "New Computer Modern", size: 12pt)
-#set document(title: "Protokoll ", author: "Lorenz Göpfert, Lukas Chao")
+#counter(page).update(1)
 
-!titelblatt
-= Gravitationswaage
+= Einleitung
+Was wird gemessen? Was ist die Motivation?
 
+= Theorie
+max 2 Seiten
 
+= Durchführung
+
+= Auswertung
+
+= Diskussion
+
+= Literatur
+
+= Verbesserungsvorschläge?
