@@ -32,10 +32,7 @@
   numbering: "1",
 )
 #counter(page).update(1)
-
-= Einleitung
-Was wird gemessen? Was ist die Motivation?
-
+#include "chapters/Einleitung.typ"
 = Theorie
 max 2 Seiten
 
