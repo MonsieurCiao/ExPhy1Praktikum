@@ -32,15 +32,12 @@
   numbering: "1",
 )
 #counter(page).update(1)
+
 #include "chapters/Einleitung.typ"
-= Theorie
-max 2 Seiten
-
-= Durchführung
-
-= Auswertung
-
-= Diskussion
+#include "chapters/Theorie.typ"
+#include "chapters/Durchfuehrung.typ"
+#include "chapters/Auswertung.typ"
+#include "chapters/Diskussion.typ"
 
 = Literatur
 
